@@ -1,5 +1,7 @@
 # Vinyl Player
 
+**▶ Drop the needle: [vinyl-player-xi.vercel.app](https://vinyl-player-xi.vercel.app/)**
+
 A Next.js app that plays music from **Spotify** and **YouTube** on a 3D turntable. Anyone can start the built-in public-domain jazz queue without signing in; a "Choose music" window searches both services and can browse connected users' playlists and liked tracks. The cover goes on the record label, the platter spins and the arm drops. Below the deck is a small (placeholder) turntable shop with product pages and a cart.
 
 ## Setup
